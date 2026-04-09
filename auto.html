@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Обьекты и машины</title>
+
+<style>
+	h1 { color: red; }
+	p {
+		color: blue;
+		font-weight: bold;
+	} 
+	.output { font-weight: bold; }
+	#payment { text-decoration: underline; }
+	#graph { border: solid black 1px; }
+	th, td { vertical-align: top; }
+</style>
+<script>
+	function makeCar() {
+		var makes = ["Chevy", "GM", "Fiat", "Webville Motors", "Tucker"];
+		var models = ["Cadillac", "500", "Bel-Air", "Taxi", "Torpedo"];
+		var years = [1955, 1957, 1948, 1954, 1961];
+		var colors = ["red", "blue", "tan", "yellow", "white"];
+		var convertible = [true, false];
+		
+		var rand1 = Math.floor(Math.random() * makes.length);
+		var rand2 = Math.floor(Math.random() * models.length);
+		var rand3 = Math.floor(Math.random() * years.length);
+		var rand4 = Math.floor(Math.random() * colors.length);
+		var rand5 = Math.floor(Math.random() * 5) +1;
+		var rand6 = Math.floor(Math.random() * 2);
+		
+		var chevy = {
+			make: "Chevy",
+			model: "Bel Air",
+			year: 1957,
+			color: "red",
+			passenger: 2,
+			convertible: false,
+			mileage: 1021,
+			started: false,
+			start: function() {
+				this.started = true;
+			},
+			stop: function() {
+				this.started = false;
+				alert ("Двигатель заглушен");
+			},
+			drive: function() {
+				if (this.started) {
+					alert(this.make + " " + this.model + " Поехали Zoom zoom!");
+			} else {
+				alert ("Сначала вам нужно завести двигатель.");
+				}
+			}
+		};
+		var cadi = {
+			make: "Cadillac",
+			model: "GM",
+			year: 1955,
+			color: "tan",
+			passenger: 5,
+			convertible: false,
+			mileage: 12892,
+			started: false,
+			start: function() {
+				this.started = true;
+			},
+			stop: function() {
+				this.started = false;
+				alert ("Двигатель заглушен");
+			},
+			drive: function() {
+				if (this.started) {
+					alert(this.make + " " + this.model + " Поехали Zoom zoom!");
+			} else {
+				alert ("Сначала вам нужно завести двигатель.");
+				}
+			}
+			};
+		var Taxi = {
+			make: "Webville Motors",
+			model: "Taxi",
+			year: 1957,
+			color: "yellow",
+			passenger: 4,
+			convertible: false,
+			mileage: 281341,
+			started: false,
+			start: function() {
+				this.started = true;
+			},
+			stop: function() {
+				this.started = false;
+				alert ("Двигатель заглушен");
+			},
+			drive: function() {
+				if (this.started) {
+					alert(this.make + " " + this.model + " Поехали Zoom zoom!");
+			} else {
+				alert ("Сначала вам нужно завести двигатель.");
+				}
+			}
+			};
+		
+		var  car = {
+			make: makes[rand1],
+			model: models[rand2],
+			year: years[rand3],
+			color: colors[rand4],
+			passengers: rand5,
+			convertible: convertible[rand6],
+			mileage: 0,
+			started: false,
+			start: function() {
+				this.started = true;
+			},
+			stop: function() {
+				this.started = false;
+				alert ("Двигатель заглушен");
+			},
+			drive: function() {
+				if (this.started) {
+					alert(this.make + " " + this.model + " Поехали Zoom zoom!");
+			} else {
+				alert ("Сначала вам нужно завести двигатель.");
+				}
+			}
+		};
+			chevy.drive();
+		chevy.start();
+		chevy.drive();
+		chevy.stop();
+		Taxi.drive();
+		Taxi.start();
+		Taxi.drive();
+		Taxi.stop();
+		cadi.drive();
+		cadi.start();
+		cadi.drive();
+		cadi.stop();
+			return car;
+		}
+	var fiat = {
+		make: "Fiat",
+		model: "500",
+		year: 1957,
+		color: "Medium Blue",
+		passenger: 2,
+		convertible: false,
+		mileage: 88000,
+		started: false,
+		start: function() {
+			this.started = true;
+		},
+		stop: function() {
+			this.started = false;
+			alert ("Двигатель заглушен");
+		},
+		drive: function() {
+			if (this.started) {
+				alert(this.make + " " + this.model + "Поехали Zoom zoom!");
+		} else {
+			alert ("Сначала вам нужно завести двигатель.");
+			}
+		}
+	};
+	
+	fiat.drive();
+	fiat.start();
+	fiat.drive();
+	fiat.stop();
+	for (var prop in fiat) {
+		console.log(prop + ":" + fiat[prop]);
+	}
+	
+	
+	
+	function displayCar(car) {
+		console.log("Твой новый автомобиль "  + car.make + " " + " " + car.model + " " + car.year + " года. ");
+	}
+	var carToSell = makeCar();
+	displayCar(carToSell);
+	var song = {
+		name: "Walk This Way",
+		artist: "Run-D.M.C.",
+		minutes: 4,
+		seconds: 3,
+		genre: "80s",
+		playing: false,
+		play: function() {
+			if (!this.playing) {
+				this.playing = true;
+				alert("Сейчас играет песня " + this.name + " by " + this.artist);
+			} else {
+				alert("Уже играет!");
+			}
+		},
+		pause : function() {
+			if(this.playing) {
+				this.playing = false;
+				alert("Песня закончилась")
+			} else {
+				alert("Песня не играет");
+				console.log("Песня не играет");
+			}
+		}
+	};
+	song.play();
+	song.pause();
+	song.pause();
+	
+	var eightBall = {
+		index: 0,
+		advice: ["yes", "no", "maybe", "not a chance"],
+		shake: function() {
+			this.index = this.index +1;
+			if (this.index >= this.advice.length) {
+				this.index = 0;
+			}
+		},
+		look: function() {
+			return this.advice[this.index];
+		}
+	};
+	eightBall.shake();
+	console.log(eightBall.look());
+	eightBall.shake();
+	console.log(eightBall.look());
+	eightBall.shake();
+	console.log(eightBall.look());
+	console.log("\u{1F600}");
+	console.log("\u{1F600}");
+	console.log("\u{1F600}");
+	console.log("\u{1F600}");
+	console.log("\u{1F600}");
+</script>
+</head>
+<body bgcolor="yellow">
+<a href="calculator.html">Главная страница</a>
+<h1>Привет, Это учебная страница по Javascript</h1>
+
+</body>
+</html>

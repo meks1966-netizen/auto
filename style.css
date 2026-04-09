@@ -1,0 +1,85 @@
+#card{
+	width: 500px;
+}
+h1{
+	color: blue;
+	font: bold 24pt Verdana, sans-serif;
+	text-align: center;
+	background-color: aqua;
+	text-decoration: underline;
+	border-top-color: red;
+	border-right-color: #EDA;
+	border-bottom-color: #41A41C;
+	border-left-color: blue;
+	border-style: solid outset;
+}
+h2{
+	color: green;
+	font: bold 16pt Verdana, sans-serif;
+	background-color: yellow;
+}
+p{
+	color: red;
+	font: bold 24pt Arial, sans-serif;
+	background-color: silver;
+	border-style: solid outset;
+	padding: 0.5em 1em;
+}
+#card_text{
+	color:maroon;
+	float: left;
+	font: 12pt Verdana, sans-serif;
+}
+#card_img{
+	float: left;
+}
+#card_author{
+	clear: left;
+	color: red;
+	font: italic 12pt Verdana, sans-serif;
+	text-align: right;
+}
+strong {
+	color: green;
+}
+h2:first-letter {
+	color: blue;
+	font: bold large Verdana, sans-serif;
+}
+h1:first-line {
+	font-style: italic;
+}
+a:link {
+	color: green;
+}
+a:active {
+	color: red;
+}
+a:visited {
+	color: blue;
+}
+a:hover {
+	color: yellow;
+}
+ol {
+	list-style-image: url(images/marker.png);
+	list-style-position: outside;
+	background-color: aqua;
+	border-style: solid outset;
+	border-color: red;
+}
+#main_block {
+	color: red;
+	background: #FFFFCC;
+	border: 1px solid #660033;
+	margin: 2em;
+	padding: 1em;
+	width: 400px;
+	text-align: center;
+}
+#first_block {
+	width: 50%;
+	border: 7px dotted #336699;
+	text-align: center;
+	margin-left: 50px;
+}

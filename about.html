@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Желтый клин</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<style type="text/css">
+			body {
+				font-family: Arial sans-serif;
+				margin: 0px;
+			}
+			#top {
+				background-color: #FFFF69;
+				background: url("images/top_bg.gif");
+				background-image: repeat-x;
+			}
+			#main {
+				background: red;
+				padding: 10px 15px 10px 15px;
+			}
+			#line {
+				background: green;
+				padding: 10px 15px 10px 15px;
+			}
+			#content {
+				background: blue;
+				padding: 10px 15px 10px 15px;
+			}
+			h1{
+				color: blue;
+				font: bold 18pt Verdana sans-serif;
+				text-align: center;
+				background-color: aqua;
+				text-decoration: underline;
+				border-top-color: red;
+				border-right-color: #EDA;
+				border-bottom-color: #41A41C;
+				border-left-color: blue;
+				border-style: solid outset;
+			}
+			#menu a {
+				color: yellow;
+				font-size: 24px;
+				font-weight: bold;
+				font-family: Arial sans-serif;
+				
+				
+				padding-left: 25px;
+				line-height: 130%;
+			}
+			#footer {
+				background: url("images/top_bg.gif");
+			}
+			#menu_a {
+				background: #4169E1;
+				width: 100px;
+				border: 7px dotted black;
+				padding: 1em 0;
+				margin: 1em;
+			}
+			#menu_a a {
+				color: #FFD700;
+				font: bold 0.8em Arial san-serif;
+				text-decoration: none;
+				display: block;
+				margin: 1em;
+			}
+			#menu_a a:hover {
+				color: #333399;
+				background: #CCFFFF;
+			}
+			#small {
+				background: yellow;
+				font-weight: bold;
+				border: 5px dotted #660033;
+				margin: 20px 10px;
+				padding; 10px;
+				height: 160px;
+				width: 350px;
+				overflow: auto;
+			}
+			.table {
+			border: 1px solid #000;
+			display: table;
+			}
+			.tr {
+			border: 1px solid #000;
+			display: table-row;
+			}
+			.td {
+			border: 1px solid #000;
+			display: table-cell;
+			padding: 5px;
+			}
+			table {
+				border-collapse: separate;
+				border: 5px solid yellow;
+			}
+			td {
+				border: 1px solid red;
+				padding: 1em;
+			}
+			td.blue {
+				border: 5px dashed blue;
+				
+			}
+			td.green {
+				border: 5px solid green;
+				
+			}
+			#block {
+				border: 2px black solid;
+				margin: 0 auto;
+				
+				width: 300px;
+			}
+		</style>
+		
+	</head>
+	<body>
+		<h1>Привет, Максим!!!</h1>
+		<table id="top"  border="0"	cellspacing="0" cellpadding="0" width="100%">
+
+		<tr>
+		<td>
+		<img src="images/top2.gif" width="107" height="74" alt="Саратовский мост">
+
+		</td>
+		</tr>
+		</table>
+		<table id="main"  border="1"	cellspacing="0" cellpadding="0" width="100%">
+
+		<tr>
+		<td id="menu" width="127">
+		
+		<a class="menu" href="#">Поселения</a><br>
+		<a class="menu" href="#">Организации</a><br>
+		<a class="menu" href="#">Научные материалы</a><br>
+		<a class="menu" href="#">Творчество</a><br>
+		<a class="menu" href="#">Новости</a><br>
+		<a class="menu" href="#">Гостевая</a><br>
+		<a class="menu" href="#">Меценаты</a><br>
+		<a class="menu" href="#">Сссылки</a><br>
+		</td>
+		<td id="line" width="127">
+		<img src="images/top1.gif" width="107" height="74">
+
+		</td>
+		<td id="content" width="127">
+		<img src="images/top3.gif" width="107" height="74">
+
+		</td>
+		
+		</tr>
+		</table>
+		<table id="footer" width="100%" height="250">
+			<tr>
+			<td></td>
+			</tr>
+		</table>
+		<div id="menu_a">
+			<a href="index.html">Главная</a><br>
+			<a href="history.html">История</a><br>
+			<a href="products.html">Продукция</a><br>
+			<a href="shops.html">Магазины</a><br>
+			<a href="contacts.html">Контакты</a><br>
+		</div>
+		<div id="small">
+		<img src="images/46.jpg" width="200" height="210" border="1" align="left">
+		Ширина данного блока 150 пиксилей. <em>Проверим</em>, удастся ли
+		контролировать ситуацию с переполнением?
+		</div>
+		<div class="table">
+			<div class="tr">
+			<div class="td">table-cell</div><div class="td">table-cell</div>
+			</div>
+			<div class="tr">
+			<div class="td">table-cell</div><div class="td">table-cell</div>
+			</div>
+			<div class="tr">
+			<div class="td">table-cell</div><div class="td">table-cell</div>
+			</div>
+			<div class="tr">
+			<div class="td">table-cell</div><div class="td">table-cell</div>
+			</div>
+		</div>
+		<table>
+		<tr>
+			<td>Ячейка 1</td>
+			<td>Ячейка 2</td>
+			<td>Ячейка 3</td>
+		</tr>
+		<tr>
+			<td>Ячейка 4</td>
+			<td class="blue">Ячейка 5</td>
+			<td class="green">Ячейка 6</td>
+		</tr>
+		<tr>
+			<td>Ячейка 7</td>
+			<td>Ячейка 8</td>
+			<td>Ячейка 9</td>
+		</tr>
+		</table>
+		<div id="block">
+		Этот блок нужно отцентрировать в CSS
+		</div>
+	</body>
+</html>
